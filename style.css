@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Raleway', sans-serif;
+    background: linear-gradient(180deg, #0c122c 0%, #0a1026 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+}
+
+.left-card{
+    background-color: #1e2c69;
+    padding: 40px;
+    width: 300px;
+    border-radius: 10px 100px 10px 10px;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.icons {
+    display: flex;
+    gap: 15px;
+}
+
+.icon-box {
+    background-color: #0c122c;
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.right-card{
+    position: relative;
+    background-color: #1e2c69;
+    padding: 40px;
+    width: 450px;
+    border-radius: 10px;
+    color: #dddbff;
+}
+
+.usage-text {
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.usage-text span {
+    color: white;
+    font-weight: 700;
+}
+
+.progress-bar{
+    width: 100%;
+    height: 20px;
+    background-color: #0c122c;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.progress {
+    height: 100%;
+    width: 81.5%;
+    background: linear-gradient(to right, #ffa399, #ff4d97);
+    border-radius: 10px;
+    position: relative;
+}
+
+.progress::after{
+    content: '';
+    position: absolute;
+    right: 3px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 12px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.storage-labels{
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: white;
+    font-weight: 700;
+}
+
+.gb-left{
+    position:absolute;
+    top: -40px;
+    right: 40px;
+    background-color: white;
+    color: black;
+    padding: 15px 25px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+}
+
+.gb-left span {
+    font-size: 12px;
+    color: gray;
+    letter-spacing: 1px;
+}
+
+.gb-left::after{
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: -15px;
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-top: 25px solid white;
+    
+}
+
+@media (max-width:768px){
+    .container{
+        flex-direction: column;
+    }
+    .right-card{
+        width: 300px;
+    }
+    .gb-left{
+        top: unset;
+        bottom: -60px;
+        right: 50%;
+        transform: translateX(50%);
+
+    }
+    .gb-left::after{
+        display: none;
+    }
+}
